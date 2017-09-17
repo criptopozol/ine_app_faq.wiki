@@ -1,4 +1,6 @@
-NOTA: Este texto es creado por ciudadanos que de ninguna manera mantienen relación con el INE. Nada de lo publicado aquí puede ni debe considerarse oficial.
+# Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudadanas en apoyo a las candidaturas independientes.
+
+**NOTA: Este texto es creado por ciudadanos que de ninguna manera mantienen relación con el INE. Nada de lo publicado aquí puede ni debe considerarse oficial.**
 
 1. ¿Porqué el INE no ha publicado una FAQ/Guía de usuario?
 
