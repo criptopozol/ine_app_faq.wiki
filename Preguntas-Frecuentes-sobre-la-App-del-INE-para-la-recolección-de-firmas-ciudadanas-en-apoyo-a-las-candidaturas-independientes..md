@@ -92,7 +92,7 @@ NOTA: Este texto es creado por ciudadanos que, de ninguna manera, mantienen rela
 
     1. Te pedirá fotografiar el frente y el reverso de la credencial. La aplicación mostrará un recuadro en el que debes encuadrar la credencial y la aplicación automáticamente tomará la fotografía.
 
-    1. Después, la aplicación "leerá" (tecnología conocida como [OCR](https://es.wikipedia.org/wiki/Reconocimiento_%C3%B3ptico_de_caracteres)) de las fotografías los datos del ciudadano y presentará la información "reconocida" en un formulario que el Auxiliar/Gestor debe verificar (y corregir en caso de errores de reconocimiento). Los datos reconocidos son:
+    1. Después, la aplicación "leerá" automáticamente de las fotografías los datos del ciudadano (tecnología conocida como [OCR](https://es.wikipedia.org/wiki/Reconocimiento_%C3%B3ptico_de_caracteres))  y presentará la información "reconocida" en un formulario que el Auxiliar/Gestor debe verificar (y corregir en caso de errores de reconocimiento). Los datos reconocidos son:
 
         * Apellido Paterno
         * Apellido Materno
