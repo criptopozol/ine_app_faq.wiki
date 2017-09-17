@@ -41,13 +41,13 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
     
     No, el aspirante puede dar de alta una cantidad ilimitada de Auxilares/Gestores
 
-1. ¿A partir de cuándo puede darme de alta el aspirante como Auxiliat/Gestor?
+1. ¿A partir de cuándo puede darme de alta el aspirante como Auxiliar/Gestor?
 
     El día que el INE expida la constancia al aspirante (entre el 5 y el 14 de octubre de 2017), al aspirante se le dará acceso al Portal Web. A partir de entonces, el aspirante puede dar de alta a sus Auxilares/Gestores.
 
 1. ¿Hay fecha límite para que el aspirante me registre como Auxiliar/Gestor?
 
-    No, desde el día que el aspirante tiene acceso al Portal Web y hasta el ultimo día para la recolección de firmas, el aspirante puede dar de alta más Auxiliares/Gestores.
+    No, desde el día que el aspirante tiene acceso al Portal Web y hasta el ultimo día disponible para la recolección de firmas, el aspirante puede dar de alta o baja a sus Auxiliares/Gestores.
 
 1. ¿El aspirante tiene que dar de alta manualmente a cada uno de sus Auxilares/Gestores?
 
