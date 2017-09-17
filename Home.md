@@ -1,5 +1,7 @@
 Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudadanas en apoyo a las candidaturas independientes.
 
+NOTA: Este texto es creado por ciudadanos que, de ninguna manera, mantienen relación con el INE. Nada de lo publicado aquí debe considerarse oficial.
+
 1. ¿Porqué el INE no ha publicado una FAQ/Guía de usuario?
 
     No lo sabemos y no queremos especular. Pero sí creemos que, a menos de un mes de iniciar el periodo de recolección de firmas, esta información ya debería estar lista por parte del INE.
@@ -14,6 +16,14 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 1. ¿Porqué hicieron esta guía?
 
     Ante la falta de acción por parte de las instituciones federales, a los ciudadanos no nos queda de otra más que demostrar que trabajar no es tan difícil.
+
+1. ¿Cuántas firmas necesito para ser candidato independiente?
+
+    Presidente: 866,593 (distribuidos en por lo menos 17 entidades federativas, que sumen cuando menos el 1% del total en la lista nominal de electores en cada una de ellas)
+
+    Senador: "se debe contar con apoyos de por lo menos la mitad más uno de los distritos electorales de la entidad y que sumen como mínimo el 1% del total en la lista nominal de electores en cada uno de ellos"
+
+    Diputado: "se debe contar con apoyos de por lo menos la mitad más uno de las secciones electorales del distrito y que sumen como mínimo el 1% del total en la lista nominal de electores en cada una de ellos"
 
 1. ¿Quién puede recolectar firmas?
 
