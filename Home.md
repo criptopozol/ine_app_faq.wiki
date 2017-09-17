@@ -108,8 +108,14 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
 1. ¿Cómo sé si las firmas que envié fueron registradas por el INE correctamente? ¿El INE me dará acuse de recibo de cada firma enviada?
 
-    1. Después de enviar las firmas con la App del INE, te llegará un acuse de recibo a tu correo electrónico y al del aspirante con la cantidad de firmas recibidas y sus folios.
+    Después de enviar las firmas con la App del INE, te llegará un acuse de recibo a tu correo electrónico y al del aspirante con la cantidad de firmas recibidas y sus folios.
 
 1. ¿Un ciudadano puede firmar para 2 o más candidatos independientes?
 
-    No, un ciudadano sólo puede apoyar a un candidato. En caso de que un ciudadano firme para 2 candidatos o más (la aplicación no puede prevenir esto), sólo contará su apoyo para el primer candidato que haya enviado la firma del ciudadano al INE.
+    No, un ciudadano sólo puede apoyar a un candidato. En caso de que un ciudadano firme para 2 candidatos o más (la aplicación no puede prevenir esto), sólo contará su apoyo para el primer candidato que haya enviado la firma del ciudadano al INE. 
+
+    [Artículo 385 de la Ley General de Instituciones y Procedimientos Electorales](https://www.juridicas.unam.mx/legislacion/ordenamiento/ley-general-de-instituciones-y-procedimientos-electorales#35931):
+
+    f) En el caso que se haya presentado por una misma persona más de una manifestación a favor de un mismo aspirante, sólo se computará una, y 
+
+    g) En el caso que una misma persona haya presentado manifestación en favor de más de un aspirante, sólo se computará la primera manifestación presentada.
