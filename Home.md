@@ -6,10 +6,10 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
 1. ¿Qué información oficial del INE hay disponible?
 
-    * [ACUERDO DEL CONSEJO GENERAL DEL INSTITUTO NACIONAL ELECTORAL POR EL QUE SE EMITEN LOS LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017)
-    * [Sección sobre Candidaturas Independientes en el portal del INE](http://www.ine.mx/candidaturasindependientes/)
-    * [Patricio Ballados, Director Ejecutivo de la DEPPP responde algunas preguntas sobre la APP](https://www.facebook.com/INEMexico/videos/10155636158886506/)
-    * [Video "promocional" de la App](https://www.youtube.com/watch?v=v8FSFFhJX4E)
+    * [ACUERDO DEL CONSEJO GENERAL DEL INSTITUTO NACIONAL ELECTORAL POR EL QUE SE EMITEN LOS LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) Publicado el 31/08/2017
+    * [Sección sobre Candidaturas Independientes en el portal del INE](http://www.ine.mx/candidaturasindependientes/) Sección creada el 08/09/2017
+    * [Patricio Ballados, Director Ejecutivo de la DEPPP responde algunas preguntas sobre la APP](https://www.facebook.com/INEMexico/videos/10155636158886506/) Publicado el 06/09/2017
+    * [Video "promocional" de la App](https://www.youtube.com/watch?v=v8FSFFhJX4E) Publicado el 15/09/2017
 
 1. ¿Porqué hicieron esta guía?
 
