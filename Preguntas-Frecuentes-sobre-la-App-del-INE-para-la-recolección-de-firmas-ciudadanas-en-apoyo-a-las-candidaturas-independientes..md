@@ -1,12 +1,13 @@
-NOTA: Este texto es creado por ciudadanos que, de ninguna manera, mantienen relación con el INE. Nada de lo publicado aquí puede ni debe considerarse oficial.
+NOTA: Este texto es creado por ciudadanos que de ninguna manera mantienen relación con el INE. Nada de lo publicado aquí puede ni debe considerarse oficial.
 
 1. ¿Porqué el INE no ha publicado una FAQ/Guía de usuario?
 
-    No lo sabemos y no queremos especular. Pero sí creemos que, a menos de un mes de iniciar el periodo de recolección de firmas, esta información ya debería estar lista por parte del INE.
+    No lo sabemos y no queremos especular. Pero sí creemos que a menos de un mes de iniciar el periodo de recolección de firmas esta información ya debería estar lista por parte del INE.
 
 1. ¿Qué información oficial del INE hay disponible?
 
     * [ACUERDO DEL CONSEJO GENERAL DEL INSTITUTO NACIONAL ELECTORAL POR EL QUE SE EMITEN LOS LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) Publicado el 31/08/2017
+    * [Ley General de Instituciones y Procedimientos Electorales](https://www.juridicas.unam.mx/legislacion/ordenamiento/ley-general-de-instituciones-y-procedimientos-electorales)
     * [Sección sobre Candidaturas Independientes en el portal del INE](http://www.ine.mx/candidaturasindependientes/) Sección creada el 08/09/2017
     * [Patricio Ballados, Director Ejecutivo de la DEPPP responde algunas preguntas sobre la APP](https://www.facebook.com/INEMexico/videos/10155636158886506/) Publicado el 06/09/2017
     * [Video "promocional" de la App](https://www.youtube.com/watch?v=v8FSFFhJX4E) Publicado el 15/09/2017
@@ -26,6 +27,8 @@ NOTA: Este texto es creado por ciudadanos que, de ninguna manera, mantienen rela
     Senador: "se debe contar con apoyos de por lo menos la mitad más uno de los distritos electorales de la entidad y que sumen como mínimo el 1% del total en la lista nominal de electores en cada uno de ellos"
 
     Diputado: "se debe contar con apoyos de por lo menos la mitad más uno de las secciones electorales del distrito y que sumen como mínimo el 1% del total en la lista nominal de electores en cada una de ellos"
+
+    Ver [aquí](http://www.ine.mx/candidaturasindependientes) para mayor detalle.
 
 1. ¿Quién puede recolectar firmas?
 
