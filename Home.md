@@ -98,11 +98,17 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
     En envío de captura:
 
+    NOTA: Sólo en este punto se requiere conexión a Internet. Este paso puede hacerse tan seguido como se desee (idealmente en casa con una conexión WiFi).
+
     1. La App mostrará la cantidad de firmas capturadas que no se han enviado al INE. 
 
     1. Al dar click en "Enviar", la App se conectará a Internet y comenzará el envío de las firmas.
 
     1. De enviarse con éxito, mostrará el folio de cada firma registrada y procederá a eliminar las firmas del teléfono/tablet.
+
+1. ¿Cómo sé si las firmas que envié fueron registradas por el INE correctamente? ¿El INE me dará acuse de recibo de cada firma enviada?
+
+    1. Después de enviar las firmas con la App del INE, te llegará un acuse de recibo a tu correo electrónico y al del aspirante con la cantidad de firmas recibidas y sus folios.
 
 1. ¿Un ciudadano puede firmar para 2 o más candidatos independientes?
 
