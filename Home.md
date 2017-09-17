@@ -21,7 +21,7 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
 1. ¿Solamente puedo recolectar firmas usando la App?
 
-    Sí, el INE aprobó el uso de la App como el único medio de recolección de firmas. Aunque existe un "régimen excepción" [Ver capítulo séptimo](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) aunque sólo aplica en "condiciones de marginación o vulnerabilidad"
+    Sí, el INE aprobó el uso de la App como el único medio de recolección de firmas. Aunque existe un "régimen excepción" [(ver capítulo séptimo)](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) aunque sólo aplica en "condiciones de marginación o vulnerabilidad"
 
 1. ¿Cómo puedo ser Auxiliar/Gestor?
 
