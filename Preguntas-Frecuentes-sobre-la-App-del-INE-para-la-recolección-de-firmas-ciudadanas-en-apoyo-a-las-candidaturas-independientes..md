@@ -1,6 +1,4 @@
-Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudadanas en apoyo a las candidaturas independientes.
-
-NOTA: Este texto es creado por ciudadanos que, de ninguna manera, mantienen relación con el INE. Nada de lo publicado aquí debe considerarse oficial.
+NOTA: Este texto es creado por ciudadanos que, de ninguna manera, mantienen relación con el INE. Nada de lo publicado aquí puede ni debe considerarse oficial.
 
 1. ¿Porqué el INE no ha publicado una FAQ/Guía de usuario?
 
@@ -16,6 +14,10 @@ NOTA: Este texto es creado por ciudadanos que, de ninguna manera, mantienen rela
 1. ¿Porqué hicieron esta guía?
 
     Ante la falta de acción por parte de las instituciones federales, a los ciudadanos no nos queda de otra más que demostrar que trabajar no es tan difícil.
+
+    Por supuesto, este documento está hecho por ciudadanos que sólo tenemos acceso a lo publicado oficialmente por el INE y a nada más. Simplemente intentamos llenar el hueco de información generado por el INE.
+
+    Y, obviamente, este documento contendrá información incorrecta que iremos corrigiendo conforme el INE publique mejor información.
 
 1. ¿Cuántas firmas necesito para ser candidato independiente?
 
