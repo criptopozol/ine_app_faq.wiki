@@ -53,3 +53,27 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
     El INE no ha dado información al respecto. En el peor de los casos, sí, el aspirante tendrá que introducir uno por uno los datos de cada uno de sus Auxiliares/Gestores. En el mejor de los casos, el Portal Web podria aceptar un archivo en formato CSV ó XLS para dar de alta Auxilares/Gestores en bloques (ojalá al INE se le haya ocurrido esto último)
 
+1. ¿Cómo instalo la App?
+
+    El INE publicará la aplicación en la Google Play Store y en Apple App Store. En tu teléfono/tablet tienes que entrar a estas "tiendas", buscar la aplicación (el INE aún no dice cómo se llamará la aplicación, probablemente "Apoyo Ciudadano" ó "Sistema de Captación y Verificación de Apoyo Ciudadano") e instalarla.
+
+1. ¿Qué requisitos debe cumplir mi teléfono/tablet?
+
+    Contar con Android mayor o igual a 5.0 ó iOS mayor o igual a 8.0
+
+1. ¿Cómo funciona la app?
+
+    Una vez instalada, te pedirá tu correo electrónico y un código de acceso (estos te llegarán a tu correo electrónico en el momento en que el aspirante te dé de alta como Auxilar/Gestor). 
+
+    Una vez validado tu registro, te presenta una pantalla donde seleccionar entre:
+
+    * Captura de Apoyo
+    * Envío de captura
+
+    En Captura de Apoyo:
+
+    1. Te pedirá seleccionar el tipo de credencial de elector que fotografiarás. Parece que hay 4 tipos (http://www.ine.mx/wp-content/uploads/2017/08/ABCcredencialesINE2017.pdf), pero la App te mostrará ejemplos de ellos y tienes que seleccionar la que corresponda a la credendial del ciudadano del que captarás el apoyo.
+
+    1. Te pedirá fotografiar el frente y el reverso de la credencial. La aplicación mostrará un recuadro en el que debes encuadrar la credencial y la aplicación automáticamente tomará la fotografía.
+
+    1. Después, la aplicación "leerá" (tecnología conocida como [OCR](https://es.wikipedia.org/wiki/Reconocimiento_%C3%B3ptico_de_caracteres)) de las fotografías los datos del ciudadano y presentará la información "reconocida" en un formulario que el Auxiliar/Gestor debe verificar (y corregir en caso de errores de reconocimiento)
