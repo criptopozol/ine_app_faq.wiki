@@ -63,6 +63,8 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
 1. ¿Cómo funciona la app?
 
+    NOTA: Esta información está basada en lo que se puede apreciar en los videos del INE. No es nada oficial ni final.
+
     Una vez instalada, te pedirá tu correo electrónico y un código de acceso (estos te llegarán a tu correo electrónico en el momento en que el aspirante te dé de alta como Auxilar/Gestor). 
 
     Una vez validado tu registro, te presenta una pantalla donde seleccionar entre:
@@ -96,7 +98,11 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
     En envío de captura:
 
-    1. 
+    1. La App mostrará la cantidad de firmas capturadas que no se han enviado al INE. 
+
+    1. Al dar click en "Enviar", la App se conectará a Internet y comenzará el envío de las firmas.
+
+    1. De enviarse con éxito, mostrará el folio de cada firma registrada y procederá a eliminar las firmas del teléfono/tablet.
 
 1. ¿Un ciudadano puede firmar para 2 o más candidatos independientes?
 
