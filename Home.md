@@ -106,4 +106,4 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
 1. ¿Un ciudadano puede firmar para 2 o más candidatos independientes?
 
-    No, un ciudadano sólo puede apoyar a un candidato. En caso de que un ciudadano firme para 2 candidatos o más, sólo contará su apoyo para el primer candidato que haya enviado la firma del ciudadano al INE.
+    No, un ciudadano sólo puede apoyar a un candidato. En caso de que un ciudadano firme para 2 candidatos o más (la aplicación no puede prevenir esto), sólo contará su apoyo para el primer candidato que haya enviado la firma del ciudadano al INE.
