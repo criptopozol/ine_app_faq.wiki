@@ -72,8 +72,32 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
     En Captura de Apoyo:
 
+    * NOTA: Para las capturas de apoyo ciudadano, NO se requiere que el teléfono/tablet cuenten con conexión a Internet. 
+
     1. Te pedirá seleccionar el tipo de credencial de elector que fotografiarás. Parece que hay 4 tipos (http://www.ine.mx/wp-content/uploads/2017/08/ABCcredencialesINE2017.pdf), pero la App te mostrará ejemplos de ellos y tienes que seleccionar la que corresponda a la credendial del ciudadano del que captarás el apoyo.
 
     1. Te pedirá fotografiar el frente y el reverso de la credencial. La aplicación mostrará un recuadro en el que debes encuadrar la credencial y la aplicación automáticamente tomará la fotografía.
 
-    1. Después, la aplicación "leerá" (tecnología conocida como [OCR](https://es.wikipedia.org/wiki/Reconocimiento_%C3%B3ptico_de_caracteres)) de las fotografías los datos del ciudadano y presentará la información "reconocida" en un formulario que el Auxiliar/Gestor debe verificar (y corregir en caso de errores de reconocimiento)
+    1. Después, la aplicación "leerá" (tecnología conocida como [OCR](https://es.wikipedia.org/wiki/Reconocimiento_%C3%B3ptico_de_caracteres)) de las fotografías los datos del ciudadano y presentará la información "reconocida" en un formulario que el Auxiliar/Gestor debe verificar (y corregir en caso de errores de reconocimiento). Los datos reconocidos son:
+
+        * Apellido Paterno
+        * Apellido Materno
+        * Nombre(s)
+        * Clave de elector
+        * Número de emisión
+        * Vigencia
+        * OCR/CIC
+
+    1. Luego, si el ciudadano acepta, debes tomar una "foto viva" del ciudadano. Es decir, una foto allí mismo de la cara del ciudadano (esto se supone tiene efectos demostrativos de que el ciudadano está allí y no simplemente le "recogieron" su credencial).
+
+    1. Después, el ciudadano tiene que firmar en la pantalla del teléfono, con su dedo.
+
+    1. Listo. La firma queda guardada en el teléfono/tablet hasta que el Gestor/Auxiliar realice el "Envío de captura"
+
+    En envío de captura:
+
+    1. 
+
+1. ¿Un ciudadano puede firmar para 2 o más candidatos independientes?
+
+    No, un ciudadano sólo puede apoyar a un candidato. En caso de que un ciudadano firme para 2 candidatos o más, sólo contará su apoyo para el primer candidato que haya enviado la firma del ciudadano al INE.
