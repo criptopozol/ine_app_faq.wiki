@@ -1,9 +1,55 @@
-Welcome to the ine_app_faq wiki!
+Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudadanas en apoyo a las candidaturas independientes.
 
-1. ¿Hay límite de Auxiliares/Gestores/Promotores?
-    
-    No, no hay ninguno
+1. ¿Porqué el INE no ha publicado una FAQ/Guía de usuario?
 
-1. ¿Qué es un Auxiliar/Gestor/Promotor?
+    No lo sabemos y no queremos especular. Pero sí creemos que, a menos de un mes de iniciar el periodo de recolección de firmas, esta información ya debería estar lista por parte del INE.
+
+1. ¿Qué información oficial del INE hay disponible?
+
+    * [ACUERDO DEL CONSEJO GENERAL DEL INSTITUTO NACIONAL ELECTORAL POR EL QUE SE EMITEN LOS LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017)
+    * [Sección sobre Candidaturas Independientes en el portal del INE](http://www.ine.mx/candidaturasindependientes/)
+    * [Patricio Ballados, Director Ejecutivo de la DEPPP responde algunas preguntas sobre la APP](https://www.facebook.com/INEMexico/videos/10155636158886506/)
+    * [Video "promocional" de la App](https://www.youtube.com/watch?v=v8FSFFhJX4E)
+
+1. ¿Porqué hicieron esta guía?
+
+    Ante la falta de acción por parte de las instituciones federales, a los ciudadanos no nos queda de otra más que demostrar que trabajar no es tan difícil.
+
+1. ¿Quién puede recolectar firmas?
+
+    Los llamados "Auxiliar/Gestor" a través del uso de la App del INE.
+
+1. ¿Solamente puedo recolectar firmas usando la App?
+
+    Sí, el INE aprobó el uso de la App como el único medio de recolección de firmas. Aunque existe un "régimen excepción" [Ver capítulo séptimo](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) aunque sólo aplica en "condiciones de marginación o vulnerabilidad"
+
+1. ¿Cómo puedo ser Auxiliar/Gestor?
+
+    El aspirante a candidato independiente deberá darte de alta en el portal web que el INE desarrolló para esto. Una vez dado de alta, te llegará a "tu correo electrónico la confirmación de su registro de alta y la información correspondiente para el acceso a la aplicación móvil"
+
+1. ¿Qué datos míos necesita el aspirante para darme de alta como Auxilar/Gestor?
+
+    *    Nombre (s);
+    *    Apellido Paterno;
+    *    Apellido Materno;
+    *    Fecha de nacimiento;
+    *    Número telefónico;
+    *    Correo electrónico, y
+    *    Cuenta de usuario para autenticarse en el sistema a través de Google o Facebook, preferentemente.
+
+1. ¿Hay límite de Auxiliares/Gestores por aspirante? 
     
-    Es una persona...
+    No, el aspirante puede dar de alta una cantidad ilimitada de Auxilares/Gestores
+
+1. ¿A partir de cuándo puede darme de alta el aspirante como Auxiliat/Gestor?
+
+    El día que el INE expida la constancia al aspirante (entre el 5 y el 14 de octubre de 2017), al aspirante se le dará acceso al Portal Web. A partir de entonces, el aspirante puede dar de alta a sus Auxilares/Gestores.
+
+1. ¿Hay fecha límite para que el aspirante me registre como Auxiliar/Gestor?
+
+    No, desde el día que el aspirante tiene acceso al Portal Web y hasta el ultimo día para la recolección de firmas, el aspirante puede dar de alta más Auxiliares/Gestores.
+
+1. ¿El aspirante tiene que dar de alta manualmente a cada uno de sus Auxilares/Gestores?
+
+    El INE no ha dado información al respecto. En el peor de los casos, sí, el aspirante tendrá que introducir uno por uno los datos de cada uno de sus Auxiliares/Gestores. En el mejor de los casos, el Portal Web podria aceptar un archivo en formato CSV ó XLS para dar de alta Auxilares/Gestores en bloques (ojalá al INE se le haya ocurrido esto último)
+
