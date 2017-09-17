@@ -110,6 +110,18 @@ Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudada
 
     Después de enviar las firmas con la App del INE, te llegará un acuse de recibo a tu correo electrónico y al del aspirante con la cantidad de firmas recibidas y sus folios.
 
+1. El hecho de tener acuse de recibo de las firmas que capturé y envié al INE, ¿significa que esas firmas ya están contadas a favor del aspirante?
+
+    No, el INE aún tiene que validar los datos de la firma contra el padrón electoral y las firmas recibidas para todos los aspirantes.
+
+1. ¿Cómo sabré si las firmas que capturé fueron verificadas por el INE?
+
+    Todo indica que el Auxiliar/Gestor no lo podrá saber. Pero el aspirante, a través del Portal Web, podrá verificar en todo momento la "situación registral" de cada registro.
+
+1. ¿Cuánto tiempo después de enviar la firma al INE, este verifica su validez?
+
+    No está claro, pero se entiende del [numerales 35 y 36](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) que "a más tardar dentro de los tres días siguientes a la recepción de la información en el servidor".
+
 1. ¿Un ciudadano puede firmar para 2 o más candidatos independientes?
 
     La aplicación no puede prevenir que un ciudadano firme más de una vez por el mismo candidato o que firme por dos o más candidatos. Pero sólo se contabilizará la primer firma que sea enviada al INE. Ver [artículo 385 de la Ley General de Instituciones y Procedimientos Electorales](https://www.juridicas.unam.mx/legislacion/ordenamiento/ley-general-de-instituciones-y-procedimientos-electorales#35931):
