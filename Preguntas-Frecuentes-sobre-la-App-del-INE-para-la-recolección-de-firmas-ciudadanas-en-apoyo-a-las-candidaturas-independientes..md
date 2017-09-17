@@ -32,11 +32,11 @@ NOTA: Este texto es creado por ciudadanos que de ninguna manera mantienen relaci
 
 1. ¿Quién puede recolectar firmas?
 
-    Los llamados "Auxiliar/Gestor" a través del uso de la App del INE.
+    Los llamados "Auxiliares/Gestores" a través del uso de la App del INE.
 
 1. ¿Solamente puedo recolectar firmas usando la App?
 
-    Sí, el INE aprobó el uso de la App como el único medio de recolección de firmas. Aunque existe un "régimen excepción" [(ver capítulo séptimo)](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) aunque sólo aplica en "condiciones de marginación o vulnerabilidad"
+    Sí, el INE aprobó el uso de la App como el único medio de recolección de firmas. Aunque existe un "régimen excepción" [(ver capítulo séptimo)](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) pero sólo aplica en "condiciones de marginación o vulnerabilidad"
 
 1. ¿Cómo puedo ser Auxiliar/Gestor?
 
@@ -75,6 +75,8 @@ NOTA: Este texto es creado por ciudadanos que de ninguna manera mantienen relaci
 1. ¿Qué requisitos debe cumplir mi teléfono/tablet?
 
     Contar con Android mayor o igual a 5.0 ó iOS mayor o igual a 8.0
+
+    El INE no ha dado mayores detalles.
 
 1. ¿Cómo funciona la app?
 
