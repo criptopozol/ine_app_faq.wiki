@@ -187,5 +187,4 @@
 
 1. Si el ciudadano no sabe escribir y, por tanto, no puede firmar, ¿el ciudadano puede ingresar la huella digital?
 
-    El INE no ha dado información al respecto. Pero muy pocos teléfonos/tablets cuentan con lector de huella digital por lo que es poco probable que el INE haya implementado esta funcionalidad. Se requiere información del INE al respecto.
-
+    El INE no ha dado información al respecto. Pero muy pocos teléfonos/tablets cuentan con lector de huella digital por lo que es poco probable que el INE haya implementado esta funcionalidad. En cualquier caso, para muchos teléfonos/tablets será imposible capturar la huella digital, por lo que se requiere información del INE al respecto de qué hacer en estos casos.
