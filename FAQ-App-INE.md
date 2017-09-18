@@ -98,6 +98,14 @@
 
     El INE no ha dado información al respecto. En el peor de los casos, sí, el aspirante tendrá que introducir uno por uno los datos de cada uno de sus Auxiliares/Gestores. En el mejor de los casos, el Portal Web podria aceptar un archivo en formato CSV ó XLS para dar de alta Auxilares/Gestores en bloques (ojalá al INE se le haya ocurrido esto último)
 
+1. ¿Un Auxiliar/Gestor puede recabar firmas en todo el país?
+
+    Si son firmas para los aspirantes a candidatos a la presidencia, sí, puede recabar firmas en todo el país. Cabe recordar que las firmas recabadas cuentan para el estado donde reside el ciudadano que brinda su apoyo, no para el estado donde reside el Auxiliar/Gestor.
+
+1. ¿Como Auxiliar/Gestor puedo tener más de un dispositivo para recaudar firmas?
+
+    No, cada Auxiliar/Gestor sólo podrá hacer uso de un dispositivo móvil para recabar el apoyo ciudadano.
+
 1. ¿Cómo instalo la App?
 
     El INE publicará la aplicación en la Google Play Store y en Apple App Store. En tu teléfono/tablet tienes que entrar a estas "tiendas", buscar la aplicación (el INE aún no dice cómo se llamará la aplicación, probablemente "Apoyo Ciudadano" ó "Sistema de Captación y Verificación de Apoyo Ciudadano") e instalarla.
