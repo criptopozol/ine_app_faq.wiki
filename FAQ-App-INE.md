@@ -22,6 +22,16 @@
 
     Y, obviamente, este documento contendrá información incorrecta que iremos corrigiendo conforme el INE publique mejor información.
 
+1. ¿Cómo puedo contribuir a esta guía?
+
+    1. Regístrate en https://github.com/join y 
+
+        1. Crea un Issue indicando tu nombre de usuario
+
+        1. Envía un email a criptopozol@protonmail.com indicando tu nombre de usuario
+
+    Si no te quieres registrar, envía un email con tu contribución/sugerencias.
+
 1. ¿Cuántas firmas necesito para ser candidato independiente?
 
     Presidente: 866,593 (distribuidos en por lo menos 17 entidades federativas, que sumen cuando menos el 1% del total en la lista nominal de electores en cada una de ellas)
