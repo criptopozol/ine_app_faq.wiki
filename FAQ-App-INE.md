@@ -184,3 +184,8 @@
     f) En el caso que se haya presentado por una misma persona más de una manifestación a favor de un mismo aspirante, sólo se computará una, y 
 
     g) En el caso que una misma persona haya presentado manifestación en favor de más de un aspirante, sólo se computará la primera manifestación presentada.
+
+1. Si el ciudadano no sabe escribir y, por tanto, no puede firmar, ¿el ciudadano puede ingresar la huella digital?
+
+    El INE no ha dado información al respecto. Pero muy pocos teléfonos/tablets cuentan con lector de huella digital por lo que es poco probable que el INE haya implementado esta funcionalidad. Se requiere información del INE al respecto.
+
