@@ -64,6 +64,24 @@
     *    Correo electrónico, y
     *    Cuenta de usuario para autenticarse en el sistema a través de Google o Facebook, preferentemente.
 
+1. ¿Cómo obtengo una "Cuenta de usuario para autenticarse en el sistema a través de Google o Facebook"?
+
+    Para Google (NOTA: suele requerir tu teléfono celular para verificar la cuenta)
+
+    1. Ve a https://accounts.google.com/signup?hl=es
+
+    1. Introduce tus datos (no necesariamente tienen que ser reales)
+
+    1.  Puedes decidir si crear una cuenta de correo electrónico con terminación "@gmail.com" ó usar tu cuenta de correo actual (si ya tienes email en otro servicio, por ejemplo "@yahoo.com.mx"). Dependiendo tu decisión, este email (el nuevo en @gmail.com ó el que ya tenías) es el dato que debes dar al aspirante para que te registre.
+
+    Para Facebook:
+
+    1. Ve a https://es-la.facebook.com/
+
+    1. Introduce tus datos en la sección "Abre una cuenta"
+
+    1. Facebook pide un teléfono ó un correo para darte de alta. Recomendamos crear una cuenta de correo nueva en cualquier servicio (aunque recomendamos servicios como https://protonmail.com/es/signup ó https://riseup.net/  ó https://app.tutanota.com/#register)
+
 1. ¿Hay límite de Auxiliares/Gestores por aspirante? 
     
     No, el aspirante puede dar de alta una cantidad ilimitada de Auxilares/Gestores
