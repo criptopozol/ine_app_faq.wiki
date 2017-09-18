@@ -26,7 +26,7 @@
 
     1. Regístrate en https://github.com/join y 
 
-        1. Crea un Issue indicando tu nombre de usuario
+        1. Crea un Issue indicando tu nombre de usuario, ó
 
         1. Envía un email a criptopozol@protonmail.com indicando tu nombre de usuario
 
