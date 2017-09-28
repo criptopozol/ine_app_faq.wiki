@@ -43,7 +43,7 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
     Presidente: 866,593 (distribuidos en por lo menos 17 entidades federativas, que sumen cuando menos el 1% del total en la lista nominal de electores en cada una de ellas)
 
-![Tabla por Estado](https://github.com/criptopozol/ine_app_faq/raw/master/TablaINEEstados.small.png)
+    ![Tabla por Estado](https://github.com/criptopozol/ine_app_faq/raw/master/TablaINEEstados.small.png)
 
     Senador: "se debe contar con apoyos de por lo menos la mitad más uno de los distritos electorales de la entidad y que sumen como mínimo el 1% del total en la lista nominal de electores en cada uno de ellos"
 
