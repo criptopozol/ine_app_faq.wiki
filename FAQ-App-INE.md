@@ -13,7 +13,9 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 1. **¿Qué información oficial del INE hay disponible?**
 
     * [ACUERDO DEL CONSEJO GENERAL DEL INSTITUTO NACIONAL ELECTORAL POR EL QUE SE EMITEN LOS LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) Publicado el 31/08/2017
-    * [LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.ine.mx/wp-content/uploads/2017/09/ANEXO-1-CG387-17.pdf) Publicado el 31/08/2017
+    * [Anexo 1. LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.ine.mx/wp-content/uploads/2017/09/ANEXO-1-CG387-17.pdf) Publicado el 31/08/2017
+    * [Anexo 1a. Anexo único. Plazos y procedimiento para recabar apoyo ciudadano a través de la solución tecnológica](http://repositoriodocumental.ine.mx/xmlui/bitstream/handle/123456789/93514/CGex201708-28-ap-12-a1a.pdf?sequence=3&isAllowed=y) Publicado el 31/08/2017
+    * [Anexo 2. Informe de la aplicación de la Prueba Piloto para evaluar la Solución Tecnológica para la Captación de Apoyo Ciudadano ](http://repositoriodocumental.ine.mx/xmlui/bitstream/handle/123456789/93514/CGex201708-28-ap-12-a2.pdf?sequence=4&isAllowed=y) Publicado el 31/08/2017
     * [Ley General de Instituciones y Procedimientos Electorales](https://www.juridicas.unam.mx/legislacion/ordenamiento/ley-general-de-instituciones-y-procedimientos-electorales)
     * [Sección sobre Candidaturas Independientes en el portal del INE](http://www.ine.mx/candidaturasindependientes/) Sección creada el 08/09/2017
     * [Patricio Ballados, Director Ejecutivo de la DEPPP responde algunas preguntas sobre la APP](https://www.facebook.com/INEMexico/videos/10155636158886506/) Publicado el 06/09/2017
@@ -169,6 +171,8 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
     * Los teléfonos o tabletas deben tener capacidad de memoria amplia.
 
     El INE realizó una prueba con diferentes celulares. La aplicación no funcionó bien en los siguientes celulares:
+
+    ![Fallas](https://github.com/criptopozol/ine_app_faq/raw/master/TablaFallasMoviles.png)
 
     El INE no ha dado mayores detalles.
 
