@@ -6,11 +6,11 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
 # 1. Sobre la guía
 
-1. ¿Porqué el INE no ha publicado una FAQ/Guía de usuario?
+1. **¿Porqué el INE no ha publicado una FAQ/Guía de usuario?**
 
     No lo sabemos y no queremos especular. Pero sí creemos que a menos de un mes de iniciar el periodo de recolección de firmas esta información ya debería estar lista por parte del INE.
 
-1. ¿Qué información oficial del INE hay disponible?
+1. **¿Qué información oficial del INE hay disponible?**
 
     * [ACUERDO DEL CONSEJO GENERAL DEL INSTITUTO NACIONAL ELECTORAL POR EL QUE SE EMITEN LOS LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) Publicado el 31/08/2017
     * [LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.ine.mx/wp-content/uploads/2017/09/ANEXO-1-CG387-17.pdf) Publicado el 31/08/2017
@@ -19,7 +19,7 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
     * [Patricio Ballados, Director Ejecutivo de la DEPPP responde algunas preguntas sobre la APP](https://www.facebook.com/INEMexico/videos/10155636158886506/) Publicado el 06/09/2017
     * [Video "promocional" de la App](https://www.youtube.com/watch?v=v8FSFFhJX4E) Publicado el 15/09/2017
 
-1. ¿Porqué hicieron esta guía?
+1. **¿Porqué hicieron esta guía?**
 
     Ante la falta de acción por parte de las instituciones federales, a los ciudadanos no nos queda de otra más que demostrar que trabajar no es tan difícil.
 
@@ -27,7 +27,7 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
     Y, obviamente, este documento contendrá información incorrecta que iremos corrigiendo conforme el INE publique mejor información.
 
-1. ¿Cómo puedo contribuir a esta guía?
+1. **¿Cómo puedo contribuir a esta guía?**
 
     1. Regístrate en https://github.com/join y 
 
@@ -39,7 +39,7 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
 # 2. Sobre las firmas
 
-1. ¿Cuántas firmas necesito para ser candidato independiente?
+1. **¿Cuántas firmas necesito para ser candidato independiente?**
 
     Presidente: 866,593 (distribuidos en por lo menos 17 entidades federativas, que sumen cuando menos el 1% del total en la lista nominal de electores en cada una de ellas)
 
@@ -49,11 +49,11 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
     Ver [aquí](http://www.ine.mx/candidaturasindependientes) para mayor detalle.
 
-1. ¿Cuándo se van a recabar las firmas?
+1. **¿Cuándo se van a recabar las firmas?**
 
-   Del 10 de octubre de 2017 y hasta el 6 de febrero de 2018.
+    Del 10 de octubre de 2017 y hasta el 6 de febrero de 2018.
 
-1. ¿Quién puede recolectar firmas?
+1. **¿Quién puede recolectar firmas?**
 
     Los llamados "Auxiliares/Gestores" a través del uso de la App del INE.
 
@@ -64,19 +64,19 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
     Los teléfonos celulares o tabletas deberán tener instalada una aplicación para recabar firmas.
 
 
-1. ¿Solamente puedo recolectar firmas usando la App?
+1. **¿Solamente puedo recolectar firmas usando la App?**
 
     Sí, el INE aprobó el uso de la App como el único medio de recolección de firmas. Aunque existe un "régimen excepción" [(ver capítulo séptimo)](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) pero sólo aplica en "condiciones de marginación o vulnerabilidad"
 
-1. ¿En qué casos puede recabarse el apoyo ciudadano a mano?
+1. **¿En qué casos puede recabarse el apoyo ciudadano a mano?**
 
-   Cuando sea materialmente imposible recabarlo con la aplicación por las condiciones de marginación del lugar y población y en aquellas localidades en donde la autoridad competente declare situación de emergencia por desastres naturales que impida el funcionamiento correcto de la aplicación.
+    Cuando sea materialmente imposible recabarlo con la aplicación por las condiciones de marginación del lugar y población y en aquellas localidades en donde la autoridad competente declare situación de emergencia por desastres naturales que impida el funcionamiento correcto de la aplicación.
 
-1. ¿Cómo puedo ser Auxiliar/Gestor para ayudar a recabar firmas de apoyo ciudadano?
+1. **¿Cómo puedo ser Auxiliar/Gestor para ayudar a recabar firmas de apoyo ciudadano?**
 
     El aspirante a candidato independiente deberá darte de alta en el portal web que el INE desarrolló para esto. Una vez dado de alta, te llegará a "tu correo electrónico la confirmación de su registro de alta y la información correspondiente para el acceso a la aplicación móvil"
 
-1. ¿Qué datos míos necesita el aspirante para darme de alta como Auxilar/Gestor?
+1. **¿Qué datos míos necesita el aspirante para darme de alta como Auxilar/Gestor?**
 
     *    Nombre (s);
     *    Apellido Paterno;
@@ -86,7 +86,7 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
     *    Correo electrónico, y
     *    Cuenta de usuario para autenticarse en el sistema a través de Google o Facebook, preferentemente.
 
-1. ¿Cómo obtengo una "Cuenta de usuario para autenticarse en el sistema a través de Google o Facebook"?
+1. **¿Cómo obtengo una "Cuenta de usuario para autenticarse en el sistema a través de Google o Facebook"?**
 
     Para Google (NOTA: suele requerir tu teléfono celular para verificar la cuenta)
 
@@ -104,79 +104,79 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
     1. Facebook pide un teléfono ó un correo para darte de alta. Recomendamos crear una cuenta de correo nueva en cualquier servicio (aunque recomendamos servicios como https://protonmail.com/es/signup ó https://riseup.net/  ó https://app.tutanota.com/#register)
 
-1. ¿Hay límite de Auxiliares/Gestores por aspirante? 
+1. **¿Hay límite de Auxiliares/Gestores por aspirante?** 
     
     No, el aspirante puede dar de alta una cantidad ilimitada de Auxilares/Gestores
 
-1. ¿A partir de cuándo puede darme de alta el aspirante como Auxiliar/Gestor?
+1. **¿A partir de cuándo puede darme de alta el aspirante como Auxiliar/Gestor?**
 
     El día que el INE expida la constancia al aspirante (entre el 5 y el 14 de octubre de 2017), al aspirante se le dará acceso al Portal Web. A partir de entonces, el aspirante puede dar de alta a sus Auxilares/Gestores.
 
-1. ¿Cómo sé si ya soy Auxiliar/Gestor?
+1. **¿Cómo sé si ya soy Auxiliar/Gestor?**
 
-   Si el/la aspirante lo ha inscrito, el auxiliar recibirá inmediatamente en su cuenta de correo electrónico la confirmación de su registro de alta y la información correspondiente para el acceso a la aplicación móvil, con el fin de recabar el apoyo ciudadano correspondiente al aspirante.
+    Si el/la aspirante lo ha inscrito, el auxiliar recibirá inmediatamente en su cuenta de correo electrónico la confirmación de su registro de alta y la información correspondiente para el acceso a la aplicación móvil, con el fin de recabar el apoyo ciudadano correspondiente al aspirante.
  
-1. ¿Hay fecha límite para que el aspirante me registre como Auxiliar/Gestor?
+1. **¿Hay fecha límite para que el aspirante me registre como Auxiliar/Gestor?**
 
     No, desde el día que el aspirante tiene acceso al Portal Web y hasta el ultimo día disponible para la recolección de firmas, el aspirante puede dar de alta o baja a sus Auxiliares/Gestores.
 
-1. ¿El aspirante tiene que dar de alta manualmente a cada uno de sus Auxilares/Gestores?
+1. **¿El aspirante tiene que dar de alta manualmente a cada uno de sus Auxilares/Gestores?**
 
     El INE no ha dado información al respecto. En el peor de los casos, sí, el aspirante tendrá que introducir uno por uno los datos de cada uno de sus Auxiliares/Gestores. En el mejor de los casos, el Portal Web podria aceptar un archivo en formato CSV ó XLS para dar de alta Auxilares/Gestores en bloques (ojalá al INE se le haya ocurrido esto último)
 
-1. ¿Un Auxiliar/Gestor puede recabar firmas en todo el país?
+1. **¿Un Auxiliar/Gestor puede recabar firmas en todo el país?**
 
     Si son firmas para los aspirantes a candidatos a la presidencia, sí, puede recabar firmas en todo el país. Cabe recordar que las firmas recabadas cuentan para el estado donde reside el ciudadano que brinda su apoyo, no para el estado donde reside el Auxiliar/Gestor.
 
-1. ¿Los Auxiliares/Gestores pueden recabar apoyo ciudadano en el extranjero?
+1. **¿Los Auxiliares/Gestores pueden recabar apoyo ciudadano en el extranjero?**
 
-   Sí. Los auxiliares podrán recabar apoyo ciudadano en el extranjero de los ciudadanos que tengan credencial vigente y se encuentren en la lista nominal.
+    Sí. Los auxiliares podrán recabar apoyo ciudadano en el extranjero de los ciudadanos que tengan credencial vigente y se encuentren en la lista nominal.
 
-1. ¿Como Auxiliar/Gestor puedo tener más de un dispositivo para recaudar firmas?
+1. **¿Como Auxiliar/Gestor puedo tener más de un dispositivo para recaudar firmas?**
 
     No, cada Auxiliar/Gestor sólo podrá hacer uso de un dispositivo móvil para recabar el apoyo ciudadano.
 
-1. ¿En qué lugares se recabará el apoyo ciudadano?
+1. **¿En qué lugares se recabará el apoyo ciudadano?**
 
-   * En reuniones públicas
-   * Asambleas públicas
-   * Marchas
-   * Cualquier actividad dirigida a la ciudadanía en general como conciertos públicos, eventos culturales públicos o similares. 
-   * Los auxiliaren tienen PROHIBIDO llamar al voto a favor o en contra de algún aspirante o candidato.
+    * En reuniones públicas
+    * Asambleas públicas
+    * Marchas
+    * Cualquier actividad dirigida a la ciudadanía en general como conciertos públicos, eventos culturales públicos o similares. 
+    * Los auxiliaren tienen PROHIBIDO llamar al voto a favor o en contra de algún aspirante o candidato.
 
-1. ¿Qué es la aplicación móvil/app?
+1. **¿Qué es la aplicación móvil/app?**
 
-   Un programa que se instala en el teléfono celular o tableta para recabar el apoyo ciudadano y que reemplazará el proceso para recabar firmas a mano.
+    Un programa que se instala en el teléfono celular o tableta para recabar el apoyo ciudadano y que reemplazará el proceso para recabar firmas a mano.
 
-1. ¿Cómo instalo la App?
+1. **¿Cómo instalo la App?**
 
-   En el correo donde el auxiliar recibe la confirmación de su registro como Auxiliar estará la información para el acceso a la aplicación móvil.
+    En el correo donde el auxiliar recibe la confirmación de su registro como Auxiliar estará la información para el acceso a la aplicación móvil.
 
-   El INE publicará la aplicación en la Google Play Store y en Apple App Store. En tu teléfono/tablet tienes que entrar a estas "tiendas", buscar la aplicación (el INE aún no dice cómo se llamará la aplicación, probablemente "Apoyo Ciudadano" ó "Sistema de Captación y Verificación de Apoyo Ciudadano") e instalarla.
+    El INE publicará la aplicación en la Google Play Store y en Apple App Store. En tu teléfono/tablet tienes que entrar a estas "tiendas", buscar la aplicación (el INE aún no dice cómo se llamará la aplicación, probablemente "Apoyo Ciudadano" ó "Sistema de Captación y Verificación de Apoyo Ciudadano") e instalarla.
 
-   Deberá seguir las instrucciones para confirmar su alta como Auxiliar en la aplicación móvil, para lo cual deberá crear una contraseÃ±a, la cual será de uso exclusivo para cada Auxiliar/Gestor (a) y, a partir de ello, podrá realizar la captación de apoyo ciudadano. 
+    Deberá seguir las instrucciones para confirmar su alta como Auxiliar en la aplicación móvil, para lo cual deberá crear una contraseÃ±a, la cual será de uso exclusivo para cada Auxiliar/Gestor (a) y, a partir de ello, podrá realizar la captación de apoyo ciudadano. 
 
-   Cada Auxiliar/Gestor sólo podrá hacer uso de un dispositivo móvil para recabar el apoyo ciudadano.
+    Cada Auxiliar/Gestor sólo podrá hacer uso de un dispositivo móvil para recabar el apoyo ciudadano.
 
-1. ¿Qué requisitos debe cumplir mi teléfono/tablet?
+1. **¿Qué requisitos debe cumplir mi teléfono/tablet?**
 
-   * Ser un teléfono inteligente (Smartphone)
+    * Ser un teléfono inteligente (Smartphone)
    
-   * Funcionar con un sistema operativo Android 5.0 en adelante ó iOS 8.0 en adelante.
+    * Funcionar con un sistema operativo Android 5.0 en adelante ó iOS 8.0 en adelante.
 
-   * Los teléfonos o tabletas deben tener capacidad de memoria amplia.
+    * Los teléfonos o tabletas deben tener capacidad de memoria amplia.
 
-   El INE realizó una prueba con diferentes celulares. La aplicación no funcionó bien en los siguientes celulares:
+    El INE realizó una prueba con diferentes celulares. La aplicación no funcionó bien en los siguientes celulares:
 
-   El INE no ha dado mayores detalles.
+    El INE no ha dado mayores detalles.
 
-1. ¿Cómo sé la versión del sistema operativo de mi teléfono?
+1. **¿Cómo sé la versión del sistema operativo de mi teléfono?**
 
-   La versión de los teléfonos o tabletas puede consultarse en el mismo teléfono, siguiendo la ruta:
+    La versión de los teléfonos o tabletas puede consultarse en el mismo teléfono, siguiendo la ruta:
 
-   configuración/información -- configuración/general/información/versión
+    configuración/información -- configuración/general/información/versión
 
-1. ¿Cómo funciona la app?
+1. **¿Cómo funciona la app?**
 
     NOTA: Esta información está basada en lo que se puede apreciar en los videos del INE. No es nada oficial ni final.
 
@@ -221,55 +221,56 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
     1. De enviarse con éxito, mostrará el folio de cada firma registrada y procederá a eliminar las firmas del teléfono/tablet.
 
-1. ¿Habrá talleres para usar la App y el Portal Web?
 
-   Una vez que se logre la calidad de "aspirante" el INE dará capacitación a la aspirante y a los auxiliares designados por el/ella.
+1. **¿Habrá talleres para usar la App y el Portal Web?**
 
-   El material didáctico estará a disposición de todos en la página de internet del INE.
+    Una vez que se logre la calidad de "aspirante" el INE dará capacitación a la aspirante y a los auxiliares designados por el/ella.
 
-1. ¿Cómo sé que las firmas que recabo son para el/la aspirante que estoy apoyando?
+    El material didáctico estará a disposición de todos en la página de internet del INE.
 
-   La aplicación móvil para recabar el apoyo ciudadano contendrá los datos de la o el aspirante en el momento que la o el Auxiliar/Gestor (a) confirme su uso en la Aplicación móvil.
+1. **¿Cómo sé que las firmas que recabo son para el/la aspirante que estoy apoyando?**
 
-1. ¿Cómo sé si las firmas que envié fueron registradas por el INE correctamente? ¿El INE me dará acuse de recibo de cada firma enviada?
+    La aplicación móvil para recabar el apoyo ciudadano contendrá los datos de la o el aspirante en el momento que la o el Auxiliar/Gestor (a) confirme su uso en la Aplicación móvil.
+
+1. **¿Cómo sé si las firmas que envié fueron registradas por el INE correctamente? ¿El INE me dará acuse de recibo de cada firma enviada?**
 
     Después de enviar las firmas con la App del INE, te llegará un acuse de recibo a tu correo electrónico y al del aspirante con la cantidad de firmas recibidas y sus folios.
 
-1. El hecho de tener acuse de recibo de las firmas que capturé y envié al INE, ¿significa que esas firmas ya están contadas a favor del aspirante?
+1. **El hecho de tener acuse de recibo de las firmas que capturé y envié al INE, ¿significa que esas firmas ya están contadas a favor del aspirante?**
 
     No, el INE aún tiene que validar los datos de la firma contra el padrón electoral y las firmas recibidas para todos los aspirantes.
 
-1. ¿Cómo sabré si las firmas que capturé fueron verificadas por el INE?
+1. **¿Cómo sabré si las firmas que capturé fueron verificadas por el INE?**
 
     Todo indica que el Auxiliar/Gestor no lo podrá saber. Pero el aspirante, a través del Portal Web, podrá verificar en todo momento la "situación registral" de cada registro.
 
-1. ¿Cuánto tiempo después de enviar la firma al INE, este verifica su validez?
+1. **¿Cuánto tiempo después de enviar la firma al INE, este verifica su validez?**
 
     No está claro, pero se entiende del [numerales 35 y 36](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) que "a más tardar dentro de los tres días siguientes a la recepción de la información en el servidor".
 
-1. ¿Cómo saber cuánto apoyo ciudadano se está recabando?
+1. **¿Cómo saber cuánto apoyo ciudadano se está recabando?**
 
-   Solo los aspirantes podrán consultar en el portal de internet los reportes de apoyos que se hayan cargado al sistema y el estado que tiene cada registro de apoyo.
+    Solo los aspirantes podrán consultar en el portal de internet los reportes de apoyos que se hayan cargado al sistema y el estado que tiene cada registro de apoyo.
 
-1. ¿En qué casos el INE no va a contar las firmas que recabamos?
+1. **¿En qué casos el INE no va a contar las firmas que recabamos?**
 
-   * El nombre de la o el ciudadano (a) se presente con datos falsos o erróneos;
+    * El nombre de la o el ciudadano (a) se presente con datos falsos o erróneos;
 
-   * La imagen de la credencial que se presente no corresponda con la credencial para votar vigente de la o el ciudadano (a);
+    * La imagen de la credencial que se presente no corresponda con la credencial para votar vigente de la o el ciudadano (a);
 
-   * La o el ciudadano (a) no tenga su domicilio en la demarcación territorial para la que se está postulando la o el aspirante; salvo aquellos casos en que se cuente con credencial para votar desde el extranjero para los cargos de Presidente de la República y Senador. Tratándose del cargo de Senador, las credenciales para votar emitidas en el extranjero deberán estar asociadas a la entidad federativa correspondiente.
+    * La o el ciudadano (a) no tenga su domicilio en la demarcación territorial para la que se está postulando la o el aspirante; salvo aquellos casos en que se cuente con credencial para votar desde el extranjero para los cargos de Presidente de la República y Senador. Tratándose del cargo de Senador, las credenciales para votar emitidas en el extranjero deberán estar asociadas a la entidad federativa correspondiente.
 
-   * La fotografía de la credencial aparezca en blanco y negro.
+    * La fotografía de la credencial aparezca en blanco y negro.
 
-   * La o el ciudadano (a) se encuentre dado (a) de baja de la lista nominal;
+    * La o el ciudadano (a) se encuentre dado (a) de baja de la lista nominal;
 
-   * La o el ciudadano (a) no sea localizado (a) en la lista nominal;
+    * La o el ciudadano (a) no sea localizado (a) en la lista nominal;
 
-   * En el caso que se haya presentado por una misma persona más de una manifestación a favor de un mismo aspirante, sólo se computará una; y
+    * En el caso que se haya presentado por una misma persona más de una manifestación a favor de un mismo aspirante, sólo se computará una; y
 
-   * En el caso que una misma persona haya presentado manifestación de apoyo en favor de más de un aspirante al mismo cargo, sólo se computará la primera que sea recibida por el Instituto a través de la aplicación informática, siempre y cuando la o el aspirante haya alcanzado el número mínimo de apoyo ciudadano exigido por la Ley y haya cumplido con los requisitos de elegibilidad, así como los establecidos en el artículo 383 de la LGIPE.
+    * En el caso que una misma persona haya presentado manifestación de apoyo en favor de más de un aspirante al mismo cargo, sólo se computará la primera que sea recibida por el Instituto a través de la aplicación informática, siempre y cuando la o el aspirante haya alcanzado el número mínimo de apoyo ciudadano exigido por la Ley y haya cumplido con los requisitos de elegibilidad, así como los establecidos en el artículo 383 de la LGIPE.
 
-1. ¿Un ciudadano puede firmar para 2 o más candidatos independientes?
+1. **¿Un ciudadano puede firmar para 2 o más candidatos independientes?**
 
     La aplicación no puede prevenir que un ciudadano firme más de una vez por el mismo candidato o que firme por dos o más candidatos. Pero sólo se contabilizará la primer firma que sea enviada al INE. Ver [artículo 385 de la Ley General de Instituciones y Procedimientos Electorales](https://www.juridicas.unam.mx/legislacion/ordenamiento/ley-general-de-instituciones-y-procedimientos-electorales#35931):
 
@@ -277,10 +278,10 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
     g) En el caso que una misma persona haya presentado manifestación en favor de más de un aspirante, sólo se computará la primera manifestación presentada.
 
-1. Si el ciudadano no sabe escribir y, por tanto, no puede firmar, ¿el ciudadano puede ingresar la huella digital?
+1. **Si el ciudadano no sabe escribir y, por tanto, no puede firmar, ¿el ciudadano puede ingresar la huella digital?**
 
     El INE no ha dado información al respecto. Pero muy pocos teléfonos/tablets cuentan con lector de huella digital por lo que es poco probable que el INE haya implementado esta funcionalidad. En cualquier caso, para muchos teléfonos/tablets será imposible capturar la huella digital, por lo que se requiere información del INE al respecto de qué hacer en estos casos.
 
-1. ¿Cómo nos defendemos si el listado preliminar del INE contabiliza mal las firmas?
+1. **¿Cómo nos defendemos si el listado preliminar del INE contabiliza mal las firmas?**
 
-   En la Mesa de Control: Instancia conformada por personal de la Dirección Ejecutiva del Registro Federal de Electores (DERFE) que revisará aquellos registros enviados por los Auxiliares/Gestores que no fueron encontrados en la compulsa inicial contra la Lista Nominal, con el fin de corregir, en su caso, los datos capturados usando como base de revisión el expediente electrónico remitido mediante la plataforma.
+    En la Mesa de Control: Instancia conformada por personal de la Dirección Ejecutiva del Registro Federal de Electores (DERFE) que revisará aquellos registros enviados por los Auxiliares/Gestores que no fueron encontrados en la compulsa inicial contra la Lista Nominal, con el fin de corregir, en su caso, los datos capturados usando como base de revisión el expediente electrónico remitido mediante la plataforma.
