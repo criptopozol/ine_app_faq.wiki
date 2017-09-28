@@ -11,6 +11,7 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 1. ¿Qué información oficial del INE hay disponible?
 
     * [ACUERDO DEL CONSEJO GENERAL DEL INSTITUTO NACIONAL ELECTORAL POR EL QUE SE EMITEN LOS LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.dof.gob.mx/nota_detalle.php?codigo=5495706&fecha=31/08/2017) Publicado el 31/08/2017
+    * [LINEAMIENTOS PARA LA VERIFICACIÓN DEL PORCENTAJE DE APOYO CIUDADANO QUE SE REQUIERE PARA EL REGISTRO DE CANDIDATURAS INDEPENDIENTES A CARGOS FEDERALES DE ELECCIÓN POPULAR PARA EL PROCESO ELECTORAL FEDERAL 2017-2018](http://www.ine.mx/wp-content/uploads/2017/09/ANEXO-1-CG387-17.pdf) Publicado el 31/08/2017
     * [Ley General de Instituciones y Procedimientos Electorales](https://www.juridicas.unam.mx/legislacion/ordenamiento/ley-general-de-instituciones-y-procedimientos-electorales)
     * [Sección sobre Candidaturas Independientes en el portal del INE](http://www.ine.mx/candidaturasindependientes/) Sección creada el 08/09/2017
     * [Patricio Ballados, Director Ejecutivo de la DEPPP responde algunas preguntas sobre la APP](https://www.facebook.com/INEMexico/videos/10155636158886506/) Publicado el 06/09/2017
