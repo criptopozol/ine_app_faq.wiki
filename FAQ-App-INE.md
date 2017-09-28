@@ -4,6 +4,8 @@
 
 Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECUENTES APOYO CIUDADANO" del [Colectivo Infrarrealismo Jurídico](https://twitter.com/infrarreal). Gracias compas.
 
+# 1. Sobre la guía
+
 1. ¿Porqué el INE no ha publicado una FAQ/Guía de usuario?
 
     No lo sabemos y no queremos especular. Pero sí creemos que a menos de un mes de iniciar el periodo de recolección de firmas esta información ya debería estar lista por parte del INE.
@@ -34,6 +36,8 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
         1. Envía un email a criptopozol@protonmail.com indicando tu nombre de usuario
 
     Si no te quieres registrar, envía un email con tu contribución/sugerencias.
+
+# 2. Sobre las firmas
 
 1. ¿Cuántas firmas necesito para ser candidato independiente?
 
