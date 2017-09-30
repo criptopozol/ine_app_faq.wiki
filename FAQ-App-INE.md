@@ -1,6 +1,6 @@
 # Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudadanas en apoyo a las candidaturas independientes.
 
-**NOTA: Versión en PDF https://ia601504.us.archive.org/33/items/FAQColectivoInfrarrealismoJurdico2017/FAQ-App-INE.pdf 
+**NOTA: Versión en PDF https://anon.to/WJHTKI**
 
 **NOTA: En https://github.com/criptopozol/ine_app_faq/wiki/FAQ-App-INE puede verse la versión más reciente de este documento**
 
