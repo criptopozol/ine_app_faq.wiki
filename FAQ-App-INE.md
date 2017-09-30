@@ -1,6 +1,6 @@
 # Preguntas Frecuentes sobre la App del INE para la recolección de firmas ciudadanas en apoyo a las candidaturas independientes.
 
-**NOTA: La versión más reciente de este documento puede verse en https://github.com/criptopozol/ine_app_faq/wiki/FAQ-App-INE**
+**NOTA: En https://github.com/criptopozol/ine_app_faq/wiki/FAQ-App-INE puede verse la versión más reciente de este documento**
 
 **NOTA: Este texto es creado por ciudadanos que de ninguna manera mantienen relación con el INE. Nada de lo publicado aquí puede ni debe considerarse oficial.**
 
