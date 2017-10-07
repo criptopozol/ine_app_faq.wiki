@@ -8,6 +8,8 @@
 
 Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECUENTES APOYO CIUDADANO" del [Colectivo Infrarrealismo Jurídico](https://twitter.com/infrarreal). Gracias compas.
 
+Actualización 2017/10/07: Se agregó ligas a la App que ya fué publicada por el INE
+
 # 1. Sobre la guía
 
 1. **¿Porqué el INE no ha publicado una FAQ/Guía de usuario?**
@@ -160,9 +162,14 @@ Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECU
 
     En el correo donde el auxiliar recibe la confirmación de su registro como Auxiliar estará la información para el acceso a la aplicación móvil.
 
-    El INE publicará la aplicación en la Google Play Store y en Apple App Store. En tu teléfono/tablet tienes que entrar a estas "tiendas", buscar la aplicación (el INE aún no dice cómo se llamará la aplicación, probablemente "Apoyo Ciudadano" ó "Sistema de Captación y Verificación de Apoyo Ciudadano") e instalarla.
+    Debes acceder desde tu teléfono/tablet a:
 
-    Deberá seguir las instrucciones para confirmar su alta como Auxiliar en la aplicación móvil, para lo cual deberá crear una contraseÃ±a, la cual será de uso exclusivo para cada Auxiliar/Gestor (a) y, a partir de ello, podrá realizar la captación de apoyo ciudadano. 
+    * Android: https://play.google.com/store/apps/details?id=mx.ine.apoyociudadano
+    * iOS: https://itunes.apple.com/mx/app/apoyo-ciudadano-ine/id1238790658?mt=8&ign-mpt=uo%3D4
+
+    O accede en tu teléfono/tablet a "tienda" de Google Play Store (Android) ó a la de Apple App Store(iOS). Buscar la aplicación "Apoyo Ciudadano - INE" e instálala.
+
+    Deberá seguir las instrucciones para confirmar su alta como Auxiliar en la aplicación móvil, para lo cual deberá crear una contraseña, la cual será de uso exclusivo para cada Auxiliar/Gestor (a) y, a partir de ello, podrá realizar la captación de apoyo ciudadano. 
 
     Cada Auxiliar/Gestor sólo podrá hacer uso de un dispositivo móvil para recabar el apoyo ciudadano.
 
