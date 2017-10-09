@@ -8,7 +8,9 @@
 
 Actualización 2017/09/27: Se agregaron preguntas del documento "PREGUNTAS FRECUENTES APOYO CIUDADANO" del [Colectivo Infrarrealismo Jurídico](https://twitter.com/infrarreal). Gracias compas.
 
-Actualización 2017/10/07: Se agregó ligas a la App que ya fué publicada por el INE
+Actualización 2017/10/07: Se agregó ligas a la App que ya fué publicada por el INE.
+
+Actualización 2017/10/09: Nuevas fechas para la recabación del apoyo ciudadano.
 
 # 1. Sobre la guía
 
