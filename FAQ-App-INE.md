@@ -61,7 +61,9 @@ Actualización 2017/10/07: Se agregó ligas a la App que ya fué publicada por e
 
 1. **¿Cuándo se van a recabar las firmas?**
 
-    Del 10 de octubre de 2017 y hasta el 6 de febrero de 2018.
+    Del 16 de octubre de 2017 y hasta el 12 de febrero de 2018.
+
+    NOTA: Originalmente las fechas eran "Del 10 de octubre de 2017 y hasta el 6 de febrero de 2018" pero el INE modificó las fechas: https://centralelectoral.ine.mx/2017/10/07/modifica-ine-convocatoria-para-el-registro-de-candidaturas-independientes
 
 1. **¿Quién puede recolectar firmas?**
 
@@ -120,7 +122,7 @@ Actualización 2017/10/07: Se agregó ligas a la App que ya fué publicada por e
 
 1. **¿A partir de cuándo puede darme de alta el aspirante como Auxiliar/Gestor?**
 
-    El día que el INE expida la constancia al aspirante (entre el 5 y el 14 de octubre de 2017), al aspirante se le dará acceso al Portal Web. A partir de entonces, el aspirante puede dar de alta a sus Auxilares/Gestores.
+    El día que el INE expida la constancia al aspirante (el 15 de octubre de 2017), al aspirante se le dará acceso al Portal Web. A partir de entonces, el aspirante puede dar de alta a sus Auxilares/Gestores.
 
 1. **¿Cómo sé si ya soy Auxiliar/Gestor?**
 
