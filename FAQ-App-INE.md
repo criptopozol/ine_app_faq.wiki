@@ -189,9 +189,11 @@ Actualización 2017/10/07: Se agregó ligas a la App que ya fué publicada por e
 
 1. **¿Cómo sé la versión del sistema operativo de mi teléfono?**
 
-    La versión de los teléfonos o tabletas puede consultarse en el mismo teléfono, siguiendo la ruta:
+    La versión de los teléfonos o tabletas puede consultarse en el mismo teléfono:
 
-    configuración/información -- configuración/general/información/versión
+    Android: Ve a "Configuración" ó "Ajustes" > "Sistema" > "Acerca del teléfono/tablet" y en esa pantalla busca la "Versión de Android". Mas información en: https://support.google.com/nexus/answer/4457705?hl=es-419
+
+    iPhone: ve a "Ajustes" > "General" > "Información" y en esa pantalla busca la "Versión". Mas información en https://support.apple.com/es-es/HT201685
 
 1. **¿Cómo funciona la app?**
 
