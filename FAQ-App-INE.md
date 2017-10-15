@@ -28,6 +28,9 @@ Actualización 2017/10/09: Nuevas fechas para la recabación del apoyo ciudadano
     * [Sección sobre Candidaturas Independientes en el portal del INE](http://www.ine.mx/candidaturasindependientes/) Sección creada el 08/09/2017
     * [Patricio Ballados, Director Ejecutivo de la DEPPP responde algunas preguntas sobre la APP](https://www.facebook.com/INEMexico/videos/10155636158886506/) Publicado el 06/09/2017
     * [Video "promocional" de la App](https://www.youtube.com/watch?v=v8FSFFhJX4E) Publicado el 15/09/2017
+    * [Video "Desarrolla el INE una app para la recolección de firmas ciudadanas"](https://www.youtube.com/watch?v=v8FSFFhJX4E) Publicado el 15/09/2017. Único video donde se puede apreciar algunas partes de cómo funciona la App.
+    * [Video "Conoce el paso a paso de la app para captar el apoyo ciudadano"](https://www.youtube.com/watch?v=H0R3bAoj70g) Publicado el 5/10/2017. Explica el proceso a grandes rasgos del proceso de recabación de un apoyo ciudadano
+    * [Video "Apoyo ciudadano a Candidaturas Independientes en #ABCElectoral"](https://www.youtube.com/watch?v=HGWtpb8j5AA) Publicado el 12/10/2017. Explica, a muy grandes rasgos, el proceso por el cual los aspirantes a candidaturas independientes obtendrán el apoyo ciudadano. 
 
 1. **¿Porqué hicieron esta guía?**
 
